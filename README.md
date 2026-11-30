@@ -60,7 +60,7 @@ A simple 2D labyrinth game developed using **Python** and **Pygame**. Navigate t
 5. Find your way through the maze!
 
 ## 📌 About This Project
-![Maze Game Preview](images/maze-game.png)
+![Maze Game Preview](icon.png)
 
 This project was created as a personal programming project to explore Python and the Pygame library. It focuses on implementing basic game mechanics such as player movement, shooting, enemy interactions, and collision detection.
 
